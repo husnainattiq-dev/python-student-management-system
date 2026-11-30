@@ -1,0 +1,172 @@
+{
+  "STD001": {
+    "name": "Aimal",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "aimal@gmail.com",
+    "phone": "03001234567",
+    "marks": 33.0,
+    "photo": ""
+  },
+  "STD002": {
+    "name": "M Aimal",
+    "age": 23,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "aimal@gmail.com",
+    "phone": "03004455667",
+    "marks": 99.0,
+    "photo": ""
+  },
+  "STD003": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD004": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD005": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD006": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD007": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD008": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD009": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD010": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD011": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD012": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD013": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD014": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD015": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD016": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  },
+  "STD017": {
+    "name": "Husnain Attiq",
+    "age": 20,
+    "gender": "Male",
+    "course": "Software Engineering",
+    "email": "husnainattiq@gmail.com",
+    "phone": "03002744303",
+    "marks": 70.0,
+    "photo": ""
+  }
+}
